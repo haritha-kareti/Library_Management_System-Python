@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Issued Books</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>📚 Issued Books Records</h1>
+
+        <a href="/admin" class="logout-btn">
+            Back to Dashboard
+        </a>
+
+    </div>
+
+    <!-- Issued Books Table -->
+
+    <div class="card">
+
+        <h2>Issued Books Details</h2>
+
+        {% if issued %}
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>S.No</th>
+                    <th>Student ID</th>
+                    <th>Book Code</th>
+                    <th>Book Name</th>
+                    <th>Author</th>
+                    <th>Issue Date</th>
+                    <th>Return Date</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                {% for item in issued %}
+
+                {% set data = item.strip().split(',') %}
+
+                {% if data|length >= 6 %}
+
+                <tr>
+
+                    <td>{{ loop.index }}</td>
+
+                    <td>{{ data[0] }}</td>
+
+                    <td>{{ data[1] }}</td>
+
+                    <td>{{ data[2] }}</td>
+
+                    <td>{{ data[3] }}</td>
+
+                    <td>{{ data[4] }}</td>
+
+                    <td>{{ data[5] }}</td>
+
+                </tr>
+
+                {% endif %}
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+        {% else %}
+
+        <div class="empty-state">
+
+            <h3>No Books Issued Yet</h3>
+
+            <p>No student has issued any books from the library.</p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

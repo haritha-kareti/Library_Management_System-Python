@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- ================= HEADER ================= -->
+    <div class="header">
+
+        <h1>📚 Library Admin Dashboard</h1>
+
+        <a href="/logout" class="logout-btn">
+            Logout
+        </a>
+
+    </div>
+
+    <!-- ================= ADD BOOK ================= -->
+    <div class="card">
+
+        <h2>Add New Book</h2>
+
+        <form action="/add_book"
+              method="POST"
+              class="add-book-form">
+
+            <input
+                type="text"
+                name="book_name"
+                placeholder="Enter Book Name"
+                required
+            >
+
+            <input
+                type="text"
+                name="author_name"
+                placeholder="Enter Author Name"
+                required
+            >
+
+            <input
+                type="number"
+                name="copies"
+                placeholder="Number of Copies"
+                min="1"
+                required
+            >
+
+            <button type="submit">
+                Add Book
+            </button>
+
+        </form>
+
+    </div>
+
+    <!-- ================= VIEW BOOKS (SCROLLABLE) ================= -->
+    <div class="card">
+
+        <h2>Library Books</h2>
+
+        {% if books and books|length > 0 %}
+
+        <div class="table-container">
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Book Name</th>
+                        <th>Author</th>
+                        <th>Copies</th>
+                    </tr>
+                </thead>
+
+                <tbody>
+
+                    {% for book in books %}
+
+                    <tr>
+                        <td>{{ loop.index }}</td>
+                        <td>{{ book.name }}</td>
+                        <td>{{ book.author }}</td>
+                        <td>{{ book.copies }}</td>
+                    </tr>
+
+                    {% endfor %}
+
+                </tbody>
+
+            </table>
+
+        </div>
+
+        {% else %}
+
+        <div class="empty-state">
+            <h3>No Books Available</h3>
+            <p>Please add books using the form above.</p>
+        </div>
+
+        {% endif %}
+
+    </div>
+
+    <!-- ================= ISSUED BOOKS ================= -->
+    <div class="card">
+
+        <h2>Library Records</h2>
+
+        <a href="/issued_books">
+
+            <button>
+                📖 View Issued Books
+            </button>
+
+        </a>
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

@@ -1,0 +1,414 @@
+/* =========================
+   GLOBAL STYLES (FIXED)
+========================= */
+
+body{
+    margin:0;
+    padding:0;
+    font-family:'Segoe UI',sans-serif;
+    background:linear-gradient(135deg,#4facfe,#00f2fe);
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+}
+
+/* =========================
+   WELCOME PAGE
+========================= */
+
+.welcome-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.welcome-box{
+    width:90%;
+    max-width:900px;
+    background:#fff;
+    padding:40px;
+    border-radius:20px;
+    box-shadow:0 10px 25px rgba(0,0,0,0.2);
+    text-align:center;
+}
+
+.welcome-box h1{
+    color:#2c3e50;
+    margin-bottom:15px;
+}
+
+.subtitle{
+    font-size:18px;
+    color:#555;
+    margin-bottom:25px;
+}
+
+.features{
+    text-align:left;
+    margin-top:20px;
+}
+
+.features h3{
+    text-align:center;
+    margin-bottom:15px;
+}
+
+.features ul{
+    list-style:none;
+}
+
+.features li{
+    padding:10px;
+    font-size:17px;
+}
+
+.buttons{
+    margin-top:25px;
+}
+
+.btn{
+    text-decoration:none;
+    color:white;
+    padding:12px 30px;
+    border-radius:8px;
+    margin:10px;
+    display:inline-block;
+    font-weight:bold;
+}
+
+.login-btn{
+    background:#007bff;
+}
+
+.login-btn:hover{
+    background:#0056b3;
+}
+
+.register-btn{
+    background:#28a745;
+}
+
+.register-btn:hover{
+    background:#1e7e34;
+}
+
+.footer{
+    margin-top:20px;
+    color:#666;
+}
+
+/* =========================
+   LOGIN & REGISTER
+========================= */
+
+.login-container,
+.register-container{
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    min-height:100vh;
+    padding:20px;
+}
+
+.login-box,
+.register-box{
+    width:100%;
+    max-width:500px;
+    background:white;
+    padding:30px;
+    border-radius:15px;
+    box-shadow:0 5px 20px rgba(0,0,0,0.2);
+}
+
+.login-box h2,
+.register-box h2{
+    text-align:center;
+    margin-bottom:20px;
+    color:#2c3e50;
+}
+
+input,
+select{
+    width:100%;
+    padding:12px;
+    margin:10px 0;
+    border:1px solid #ccc;
+    border-radius:8px;
+    font-size:15px;
+}
+
+input:focus,
+select:focus{
+    outline:none;
+    border-color:#007bff;
+}
+
+button{
+    width:100%;
+    padding:12px;
+    border:none;
+    border-radius:8px;
+    background:#007bff;
+    color:white;
+    cursor:pointer;
+    font-size:16px;
+    transition:0.3s;
+}
+
+button:hover{
+    background:#0056b3;
+}
+
+/* =========================
+   DASHBOARD (FIXED LAYOUT)
+========================= */
+
+.dashboard{
+    width:95%;
+    max-width:1300px;
+    margin:20px auto;
+    display:block;
+}
+
+.header{
+    background:white;
+    padding:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    margin-bottom:20px;
+}
+
+.header h1{
+    color:#2c3e50;
+}
+
+.logout-btn{
+    background:red;
+    color:white;
+    padding:10px 20px;
+    border-radius:8px;
+    text-decoration:none;
+    font-weight:bold;
+}
+
+.logout-btn:hover{
+    background:darkred;
+}
+
+.card{
+    background:white;
+    padding:20px;
+    margin-bottom:20px;
+    border-radius:12px;
+    box-shadow:0 4px 12px rgba(0,0,0,0.15);
+}
+
+.card h2{
+    margin-bottom:15px;
+    color:#2c3e50;
+}
+
+/* =========================
+   TABLE SCROLL (MAIN FIX)
+========================= */
+
+.table-container{
+    max-height:420px;
+    overflow-y:auto;
+    overflow-x:auto;
+    border:1px solid #ddd;
+    border-radius:10px;
+    background:white;
+}
+
+/* Table styling */
+table{
+    width:100%;
+    border-collapse:collapse;
+}
+
+table thead th{
+    position:sticky;
+    top:0;
+    background:#007bff;
+    color:white;
+    z-index:100;
+}
+
+table th,
+table td{
+    padding:12px;
+    border:1px solid #ddd;
+    text-align:center;
+}
+
+table tr:nth-child(even){
+    background:#f8f9fa;
+}
+
+table tr:hover{
+    background:#e9f2ff;
+}
+
+/* =========================
+   CUSTOM SCROLLBAR
+========================= */
+
+.table-container::-webkit-scrollbar{
+    width:8px;
+    height:8px;
+}
+
+.table-container::-webkit-scrollbar-track{
+    background:#f1f1f1;
+    border-radius:10px;
+}
+
+.table-container::-webkit-scrollbar-thumb{
+    background:#007bff;
+    border-radius:10px;
+}
+
+.table-container::-webkit-scrollbar-thumb:hover{
+    background:#0056b3;
+}
+
+/* =========================
+   BUTTONS
+========================= */
+
+.issue-btn{
+    width:auto;
+    padding:8px 15px;
+    background:#28a745;
+    border:none;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+}
+
+.issue-btn:hover{
+    background:#1e7e34;
+}
+
+.return-btn{
+    width:auto;
+    padding:8px 15px;
+    background:#ff9800;
+    border:none;
+    border-radius:6px;
+    color:white;
+    cursor:pointer;
+}
+
+.return-btn:hover{
+    background:#e68900;
+}
+
+.delete-btn{
+    width:auto;
+    padding:8px 15px;
+    background:#dc3545;
+    border:none;
+    border-radius:6px;
+    color:white;
+}
+
+.delete-btn:hover{
+    background:#b02a37;
+}
+
+/* =========================
+   ADD BOOK FORM
+========================= */
+
+.add-book-form{
+    display:flex;
+    gap:10px;
+    flex-wrap:wrap;
+}
+
+.add-book-form input{
+    flex:1;
+    min-width:200px;
+}
+
+.add-book-form button{
+    width:180px;
+}
+
+/* =========================
+   EMPTY STATE
+========================= */
+
+.empty-state{
+    text-align:center;
+    padding:30px;
+}
+
+.empty-state h3{
+    color:#555;
+}
+
+.empty-state p{
+    color:#777;
+    margin-top:10px;
+}
+
+/* =========================
+   STOCK STATUS
+========================= */
+
+.out-stock{
+    color:red;
+    font-weight:bold;
+}
+
+/* =========================
+   SEARCH BOX
+========================= */
+
+.search-box{
+    width:100%;
+    margin-bottom:15px;
+}
+
+/* =========================
+   RESPONSIVE DESIGN
+========================= */
+
+@media(max-width:768px){
+
+    .header{
+        flex-direction:column;
+        text-align:center;
+        gap:15px;
+    }
+
+    .add-book-form{
+        flex-direction:column;
+    }
+
+    .add-book-form button{
+        width:100%;
+    }
+
+    table{
+        font-size:14px;
+    }
+
+    .welcome-box{
+        padding:25px;
+    }
+
+    .login-box,
+    .register-box{
+        width:100%;
+    }
+}

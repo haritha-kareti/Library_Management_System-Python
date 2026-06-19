@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Login</title>
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+<body>
+
+<div class="login-box">
+
+
+<h2>📚 Library Management System</h2>
+
+<p>Admin & Student Login</p>
+
+<form action="/login" method="POST">
+
+    <input
+        type="text"
+        name="username"
+        placeholder="Enter Admin Username or Student ID"
+        required
+    >
+
+    <input
+        type="password"
+        name="password"
+        placeholder="Enter Password"
+        required
+    >
+
+    <select name="role" required>
+        <option value="">Select Role</option>
+        <option value="admin">Admin</option>
+        <option value="student">Student</option>
+    </select>
+
+    <button type="submit">
+        Login
+    </button>
+
+</form>
+
+<div class="links">
+    New Student?
+    <a href="/register">Register Here</a>
+</div>
+
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

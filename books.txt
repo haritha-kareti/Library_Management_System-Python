@@ -1,0 +1,19 @@
+Data Science Basics,Andrew Ng,9
+Java Fundamentals,James Gosling,13
+Machine Learning,Tom Mitchell,7
+Deep Learning,Ian Goodfellow,5
+Computer Networks,Andrew S. Tanenbaum,9
+Artificial Intelligence,Stuart Russell,6
+Database Management System,Raghu Ramakrishnan,10
+Operating Systems,Abraham Silberschatz,8
+Software Engineering,Roger S. Pressman,7
+Web Development with Flask,Miguel Grinberg,6
+Cyber Security Essentials,Charles J. Brooks,5
+Cloud Computing,Rajkumar Buyya,9
+Data Structures and Algorithms,Narasimha Karumanchi,15
+C Programming,Dennis Ritchie,12
+C++ Programming,Bjarne Stroustrup,10
+JavaScript Fundamentals,Brendan Eich,11
+HTML and CSS,Jon Duckett,14
+Linux Administration,Evi Nemeth,6
+Internet of Things,Arshdeep Bahga,8

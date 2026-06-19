@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Issued Books</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="dashboard">
+
+    <!-- Header -->
+
+    <div class="header">
+
+        <h1>📚 My Issued Books</h1>
+
+        <a href="/student" class="logout-btn">
+            Back
+        </a>
+
+    </div>
+
+    <!-- Books Card -->
+
+    <div class="card">
+
+        <h2>Issued Books Details</h2>
+
+        {% if books %}
+
+        <table>
+
+            <thead>
+
+                <tr>
+                    <th>S.No</th>
+                    <th>Book Code</th>
+                    <th>Book Name</th>
+                    <th>Author</th>
+                    <th>Issue Date</th>
+                    <th>Return Date</th>
+                    <th>Action</th>
+                </tr>
+
+            </thead>
+
+            <tbody>
+
+                {% for book in books %}
+
+                <tr>
+
+                    <td>{{ loop.index }}</td>
+
+                    <td>{{ book.code }}</td>
+
+                    <td>{{ book.name }}</td>
+
+                    <td>{{ book.author }}</td>
+
+                    <td>{{ book.issue_date }}</td>
+
+                    <td>{{ book.return_date }}</td>
+
+                    <td>
+
+                        <form action="/return_book"
+                              method="POST">
+
+                            <input
+                                type="hidden"
+                                name="book_code"
+                                value="{{ book.code }}"
+                            >
+
+                            <button
+                                type="submit"
+                                class="return-btn">
+
+                                Return Book
+
+                            </button>
+
+                        </form>
+
+                    </td>
+
+                </tr>
+
+                {% endfor %}
+
+            </tbody>
+
+        </table>
+
+        {% else %}
+
+        <div class="empty-state">
+
+            <h3>No Books Issued Yet</h3>
+
+            <p>
+                You have not issued any books from the library.
+            </p>
+
+        </div>
+
+        {% endif %}
+
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>

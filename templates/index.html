@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Library Management System</title>
+
+
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+
+
+</head>
+
+<body>
+
+<div class="welcome-box">
+
+<h1>📚 Welcome to Library Management System</h1>
+
+<p class="subtitle">
+    A smart and efficient platform to manage library books,
+    issue and return books, and maintain records digitally.
+</p>
+
+<div class="features">
+
+    <h3>System Features</h3>
+
+    <ul>
+        <li>📖 Add New Books</li>
+        <li>📚 View Available Books</li>
+        <li>🔍 Search Books</li>
+        <li>📤 Issue Books</li>
+        <li>📥 Return Books</li>
+        <li>👨‍🎓 Student Registration & Login</li>
+        <li>👨‍💼 Admin Login & Management</li>
+        <li>💾 Automatic Record Storage</li>
+    </ul>
+
+</div>
+
+<div class="buttons">
+
+    <a href="/login_page" class="btn login-btn">
+        🔐 Login
+    </a>
+
+    <a href="/register" class="btn register-btn">
+        📝 Register
+    </a>
+
+</div>
+
+<div class="footer">
+    <p>Library Management System | Python Flask Project</p>
+</div>
+
+
+</div>
+
+<script src="{{ url_for('static', filename='script.js') }}"></script>
+
+</body>
+</html>
